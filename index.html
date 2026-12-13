@@ -52,6 +52,12 @@
       transition: max-width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     }
 
+    .site-title {
+      font-size: 2rem;
+      font-weight: 600;
+      animation: fadeIn 0.5s ease;
+    }
+
     .header {
       margin-bottom: 1.5rem;
     }
@@ -269,7 +275,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .content, .footer {
+      .content, .footer, .site-title {
         animation: none;
       }
 
@@ -288,11 +294,12 @@
   <span id="home" style="position: absolute; top: 0;"></span>
   <span id="about" style="position: absolute; top: 0;"></span>
 
+  <h1 class="site-title">hilorioze</h1>
+
   <div class="content">
     <div class="pages-wrapper">
       <div class="pages-slider">
         <div class="page page-home">
-          <h2 class="header">hilorioze</h2>
           <div class="items">
             <div class="item">
               <a href="https://github.com/hilorioze" target="_blank" rel="noopener noreferrer">
